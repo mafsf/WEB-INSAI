@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portada INSAI</title>
+</head>
+<link rel="stylesheet" href="code.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" 
+rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap" 
+rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.,im.css">
+<body>
+
+<style>
+ /* Colocar menú a la derecha */
+nav {
+display: flex;
+justify-content: space-between;
+padding: 10px 20px;
+font-family: 'Poppins', sans-serif;
+align-items: first baseline;
+}
+.nav-links {
+display: flex;
+gap: 20px;
+}
+.nav-links ul {
+display: flex;
+list-style: none;
+margin: 0;
+padding: 0;
+}
+.nav-links ul li a {
+text-decoration: none;
+color: black;
+font-weight: 600;
+padding-bottom: 4px;
+border-bottom: 3px solid transparent;
+cursor: pointer;
+}
+/* Subrayado rojo cuando está activo */
+.nav-links ul li a.active {
+color: white;
+}
+</style>
+
+<section class="header">
+<nav>
+<a href="code.html"><img src="img/Logo_insai-removebg-preview.png" alt="Logo INSAI" style="height:40px;"></a>
+<div class="nav-links" id="nav-links" id="navLinks">
+    <i class="fa  fa-times" onclick="hideMenu()"></i>
+
+<ul>
+        <li><a href="#" class="active">INICIO</a></li> 
+        <li><a href="#" class="active">PRODUCTOS</a></li> 
+        <li><a href="#" class="active">MISIÓN/VISIÓN</a></li> 
+        <li><a href="#" class="active">EQUIPO</a></li> 
+
+</ul>
+</div>
+    <i class="fa  fa-times" onclick="showMenu()"></i>
+</section>
+</nav>
+</header>
+
+<div class="text-box">
+<h1>INSAI</h1>
+<p>Dedicados a la defensa sanitaria y zoonataria en Trujillo,Venezuela</p>
+</div>
+</section>
+
+<section class="servicios">
+    <h1>Servicos que ofrecemos</h1>
+
+</section>
+<script>
+var navLinks = document.getElementById("navLinks");
+function showMenu(){
+navLinks.style.right = "0"; }
+function hideMenu () { 
+navLinks.style.right = "-200px";
+}
+</script>
+
+</body>
+</html>

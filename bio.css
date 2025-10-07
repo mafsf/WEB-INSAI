@@ -1,0 +1,133 @@
+body {
+  font-family: 'Monserrat', sans-serif;
+  overflow-x: hidden;
+  background-color: beige;
+}
+
+#menu li > a {
+  font-size: 18px;
+  font-weight: bold;
+  color: #3f3f3f;
+}
+
+#menu form > button {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#portada {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+}
+
+.portada-texto {
+  max-width: 55%;
+  text-align: left;
+  color: #000;
+}
+
+.titulo-portada {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.3em;
+}
+
+.subtitulo-portada {
+  font-size: 1.5rem;
+  color: #dc3545;
+  margin-top: 0;
+}
+
+.texto-portada {
+  margin-top: 15px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #222;
+}
+
+.portada-imagen {
+  max-width: 40%;
+}
+
+.portada-imagen img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+#intro {
+  text-align: right;
+  max-width: 50%;
+  margin: 20px auto 0 auto;
+}
+
+.objetivos {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.metas {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* La corrección añadida para separar mejor */
+.objetivos--titulo {
+  border-top: 2px;
+  margin-bottom: 40px; /* espacio extra abajo para separar de las tarjetas */
+}
+
+.objetivo {
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid rgba(196, 196, 196, 0.4);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.objetivo:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.objetivo img {
+  width: 150px;
+  filter: drop-shadow(0 0 0.9rem orange);
+  margin-top: -60px;
+}
+
+.objetivo p {
+  font-size: 15px;
+  color: rgb(63, 63, 63);
+}
+
+.objetivo--info p {
+  font-weight: 900;
+  margin: 0;
+}
+
+.objetivo--info button {
+  background-color: orange;
+  color: white;
+  font-weight: 900;
+  padding: 5px 12px;
+  border-radius: 50%;
+  font-size: 25px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.objetivo--info button:hover {
+  background-color: darkorange;
+}
